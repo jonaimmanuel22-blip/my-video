@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aspek Sosial Studi Kelayakan Agribisnis</title>
+<style>
+:root{--bg:#f3ece2;--ink:#14284a;--btn:#0f8b8d;--btnt:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10151f;--ink:#e6edf7;--btn:#4fd1c5;--btnt:#10151f}}
+:root[data-theme="dark"]{--bg:#10151f;--ink:#e6edf7;--btn:#4fd1c5;--btnt:#10151f}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:12px}
+.stage{container-type:inline-size;position:relative;width:100%;max-width:1100px;aspect-ratio:16/9;overflow:hidden;border-radius:18px;background:linear-gradient(160deg,#fff6e8,#fbdcc0 70%,#f6c9a8);box-shadow:0 10px 36px rgba(20,40,74,.3);font-size:clamp(11px,1.7cqw,20px)}
+.o{position:absolute;border-radius:50%;filter:blur(.3px)}
+.o1{width:34cqw;height:34cqw;right:-8cqw;top:-12cqw;background:rgba(15,139,141,.18)}
+.o2{width:22cqw;height:22cqw;left:-7cqw;top:8%;background:rgba(255,112,67,.16)}
+.o3{width:12cqw;height:12cqw;right:22%;bottom:30%;background:rgba(15,139,141,.12)}
+.p{position:absolute;width:.9cqw;height:.9cqw;border-radius:50%;background:#0f8b8d;opacity:.35;animation:fl 9s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-3cqw) translateX(1.5cqw);opacity:.7}}
+.floor{position:absolute;left:0;right:0;bottom:0;height:19%;background:repeating-linear-gradient(90deg,transparent 0 9cqw,rgba(0,0,0,.12) 9cqw 9.15cqw),linear-gradient(#c99b6b,#a67a4f)}
+.floor:before{content:"";position:absolute;left:0;right:0;top:0;height:.6cqw;background:#8a613b}
+#plant{position:absolute;right:2%;bottom:15%;height:30%}
+#pres{position:absolute;left:4%;bottom:14.5%;height:70%;width:auto;animation:br 4s ease-in-out infinite}
+@keyframes br{50%{transform:translateY(-.4cqw)}}
+.shd{position:absolute;left:5.5%;bottom:14%;width:17cqw;height:2cqw;border-radius:50%;background:rgba(0,0,0,.22);filter:blur(4px)}
+.pill{position:absolute;top:3.2%;background:rgba(20,40,74,.88);color:#fff;border-radius:99px;padding:.5cqw 1.5cqw;font-size:1.35cqw;font-weight:600;letter-spacing:.02em;z-index:3}
+.pill b{color:#ffb199}
+.card{position:absolute;left:32%;right:4%;top:12%;background:rgba(255,255,255,.95);border-radius:1.6cqw;padding:1.8cqw 2.2cqw 2cqw;box-shadow:0 1cqw 3cqw rgba(20,40,74,.22);color:#14284a;min-height:9cqw;overflow:hidden;animation:in .5s ease both}
+.card:before{content:"";position:absolute;left:0;right:0;top:0;height:.55cqw;background:linear-gradient(90deg,#0f8b8d,#ff7043)}
+@keyframes in{from{opacity:0;transform:translateX(3cqw)}}
+.top{display:flex;align-items:center;gap:1.2cqw;margin-bottom:1cqw}
+.ic{font-size:3cqw;line-height:1;background:#e3f4f3;border-radius:1.2cqw;width:5cqw;height:5cqw;display:grid;place-items:center}
+.n{font-size:1.2cqw;color:#0f8b8d;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+h2{margin:0;font-size:2.5cqw;line-height:1.15}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:.8cqw;counter-reset:k}
+li{counter-increment:k;display:flex;align-items:center;gap:1cqw;background:#eef7f6;border-radius:.9cqw;padding:.75cqw 1.2cqw;font-size:1.85cqw;animation:pop .5s cubic-bezier(.2,.9,.3,1.2) both}
+li:before{content:counter(k);flex:none;width:2.6cqw;height:2.6cqw;border-radius:50%;background:#0f8b8d;color:#fff;font-size:1.4cqw;font-weight:700;display:grid;place-items:center}
+@keyframes pop{from{opacity:0;transform:translateX(-2cqw) scale(.96)}}
+.sub{position:absolute;left:2%;right:2%;bottom:3.4%;background:rgba(20,40,74,.96);color:#fff;border-radius:1.1cqw;border-left:.7cqw solid #ff7043;padding:1.1cqw 1.8cqw;font-size:1.7cqw;line-height:1.45;min-height:5.2cqw;display:flex;align-items:center;z-index:3}
+.bar{position:absolute;left:0;bottom:0;height:.9cqw;width:100%;background:rgba(20,40,74,.25);z-index:3}
+#fill{height:100%;width:0;background:linear-gradient(90deg,#0f8b8d,#ff7043);transition:width .5s}
+.start{position:absolute;inset:0;display:flex;flex-direction:column;gap:1.2cqw;align-items:center;justify-content:center;background:rgba(20,40,74,.55);z-index:5;color:#fff;text-align:center}
+.start h1{margin:0;font-size:3.2cqw}.start p{margin:0;font-size:1.8cqw;opacity:.9}
+.start button{font:inherit;font-size:2.3cqw;padding:1.1cqw 3cqw;border:0;border-radius:99px;background:#ff7043;color:#fff;font-weight:700;cursor:pointer;box-shadow:0 .6cqw 1.8cqw rgba(0,0,0,.3);margin-top:1cqw}
+.ctl{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.ctl button{font:inherit;font-size:15px;padding:8px 16px;border:0;border-radius:10px;background:var(--btn);color:var(--btnt);cursor:pointer}
+.hid{display:none}
+.talking #open{display:block}.talking #smile{display:none}
+#open{display:none;transform-box:fill-box;transform-origin:center;animation:mouth .22s infinite alternate}
+.talking #arm{animation:wave 1.2s ease-in-out infinite}
+#eyes{transform-box:fill-box;transform-origin:center;animation:blink 4.5s infinite}
+#arm{transform-box:view-box;transform-origin:158px 232px}
+@keyframes mouth{from{transform:scaleY(.25)}to{transform:scaleY(1)}}
+@keyframes wave{50%{transform:rotate(-12deg)}}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+@media (max-width:640px){.stage{aspect-ratio:9/16;font-size:3.1cqw}.card{left:4%;right:4%;top:10%;padding:4cqw}.ic{font-size:7cqw;width:12cqw;height:12cqw}.n{font-size:3cqw}h2{font-size:5.6cqw}li{font-size:4cqw;padding:2cqw 3cqw;gap:2.5cqw}li:before{width:6cqw;height:6cqw;font-size:3.4cqw}ul{gap:1.8cqw}#pres{left:50%;transform:translateX(-50%);height:34%;bottom:23%;animation:none}.shd,#plant{display:none}.pill{font-size:3cqw;padding:1cqw 3cqw}.sub{font-size:3.9cqw;padding:3cqw;min-height:15cqw;bottom:2%}.floor{height:24%}.start h1{font-size:6.5cqw}.start p{font-size:3.6cqw}.start button{font-size:5.5cqw;padding:3cqw 8cqw}.bar{height:1.6cqw}}
+</style>
+</head>
+<body>
+<div class="stage" id="stage">
+  <div class="o o1"></div><div class="o o2"></div><div class="o o3"></div>
+  <i class="p" style="left:18%;top:22%"></i><i class="p" style="left:60%;top:70%;animation-delay:-3s"></i><i class="p" style="left:88%;top:40%;animation-delay:-6s"></i><i class="p" style="left:42%;top:8%;animation-delay:-2s"></i>
+  <div class="floor"></div>
+  <svg id="plant" viewBox="0 0 120 200"><rect x="38" y="150" width="44" height="50" rx="6" fill="#ff7043"/><g fill="#0f8b8d"><path d="M60 150C20 130 14 80 40 40c20 30 28 70 20 110z"/><path d="M60 150C100 120 108 70 84 30c-24 34-30 74-24 120z" fill="#12a3a5"/><path d="M60 150C56 100 62 60 60 10c-12 40-14 90 0 140z" fill="#0b6e70"/></g></svg>
+  <div class="pill">Jonathan I. Sihombing · <b>2301110731</b> · Agribisnis</div>
+  <div class="pill" id="clock" style="right:3%">0:00 / maks 4:00</div>
+  <div class="shd"></div>
+  <svg id="pres" viewBox="0 0 200 300" aria-label="Jonathan Immanuel Sihombing">
+    <path d="M18 300C18 240 48 214 100 214s82 26 82 86z" fill="#1d3557"/>
+    <path d="M78 214l22 40 22-40z" fill="#f4f6f8"/>
+    <path d="M78 214l-14 6 26 52 10-18zM122 214l14 6-26 52-10-18z" fill="#14284a"/>
+    <rect x="127" y="246" width="30" height="16" rx="3" fill="#fff" transform="rotate(-6 142 254)"/>
+    <text x="131" y="257" font-size="7" font-weight="700" fill="#1d3557" transform="rotate(-6 142 254)">Jonathan</text>
+    <rect x="87" y="180" width="26" height="40" rx="8" fill="#b97a50"/>
+    <ellipse cx="61" cy="122" rx="6" ry="10" fill="#c68a5e"/><ellipse cx="139" cy="122" rx="6" ry="10" fill="#c68a5e"/>
+    <path d="M62 108C62 78 138 78 138 108L137 136C133 160 117 173 100 173S67 160 63 136z" fill="#d49a6a"/>
+    <path d="M70 150q8 14 30 16q22-2 30-16q-6 20-30 22q-24-2-30-22z" fill="#3a2a22" opacity=".16"/>
+    <path d="M59 114C52 72 78 50 104 52c30 1 47 22 40 62c-2-16-9-26-22-32c-14 8-38 6-52 14c-6 6-10 12-11 18z" fill="#17120f"/>
+    <path d="M76 104q9-6 18-2M106 102q9-4 18 2" stroke="#17120f" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+    <g id="eyes"><ellipse cx="85" cy="117" rx="7" ry="5" fill="#fff"/><ellipse cx="115" cy="117" rx="7" ry="5" fill="#fff"/>
+      <circle cx="86" cy="117" r="3.6" fill="#2b1a12"/><circle cx="116" cy="117" r="3.6" fill="#2b1a12"/>
+      <circle cx="87.2" cy="115.8" r="1.1" fill="#fff"/><circle cx="117.2" cy="115.8" r="1.1" fill="#fff"/></g>
+    <path d="M100 120l-3 17q3 3 7 0" stroke="#a8704a" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path id="smile" d="M87 149q13 11 26 0" stroke="#7a3b2e" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <g id="open"><path d="M88 148q12 18 24 0z" fill="#6b2323"/><path d="M90 148h20q-2 4-10 4t-10-4z" fill="#fff"/></g>
+    <g id="arm"><path d="M158 232q30 -6 34 -60" stroke="#1d3557" stroke-width="22" fill="none" stroke-linecap="round"/><circle cx="192" cy="164" r="11" fill="#d49a6a"/></g>
+  </svg>
+  <div class="card" id="card"></div>
+  <div class="sub" id="sub"></div>
+  <div class="bar"><div id="fill"></div></div>
+  <div class="start" id="start"><h1>Aspek Sosial dalam Studi Kelayakan Agribisnis</h1><p>Presentasi animasi · durasi sekitar 2,5 menit (maksimal 4 menit)</p><button id="go">▶ Mulai Presentasi</button></div>
+</div>
+<div class="ctl">
+  <button id="prev">⏮ Sebelumnya</button><button id="pp">⏸ Jeda</button><button id="next">Berikutnya ⏭</button><button id="mute">🔊 Suara: hidup</button>
+</div>
+<script>
+const S=[
+{ic:"👋",t:"Pembukaan",s:[
+["Jonathan Immanuel Sihombing","Selamat datang. Saya Jonathan Immanuel Sihombing."],
+["NIM 2301110731","Nomor induk mahasiswa saya dua tiga nol satu satu satu nol tujuh tiga satu."],
+["Program Studi Agribisnis","Dari Program Studi Agribisnis."],
+["Topik: Aspek Sosial dalam Studi Kelayakan","Hari ini saya membahas aspek sosial dalam studi kelayakan agribisnis."]]},
+{ic:"🧭",t:"Posisi Aspek Sosial",s:[
+["Studi kelayakan mengkaji banyak aspek","Studi kelayakan menilai aspek pasar, teknis, manajemen, keuangan, hukum, dan lingkungan."],
+["Aspek sosial: dampak dan penerimaan masyarakat","Aspek sosial menilai dampak usaha dan penerimaan masyarakat sekitar."],
+["Layak finansial belum tentu layak sosial","Usaha yang untung belum tentu layak, bila ditolak atau merugikan warga."]]},
+{ic:"🤝",t:"Pihak yang Terlibat",s:[
+["Petani dan kelompok tani","Pertama, petani dan kelompok tani."],
+["Tenaga kerja lokal","Kedua, tenaga kerja lokal."],
+["Masyarakat sekitar lokasi usaha","Ketiga, masyarakat di sekitar lokasi usaha."],
+["Pemerintah desa dan tokoh masyarakat","Keempat, pemerintah desa dan tokoh masyarakat."]]},
+{ic:"🔍",t:"Hal yang Dikaji",s:[
+["Kesempatan kerja dan keterampilan","Pertama, kesempatan kerja dan peningkatan keterampilan."],
+["Pendapatan dan pemerataan manfaat","Kedua, perubahan pendapatan dan pemerataan manfaat."],
+["Akses dan penggunaan lahan","Ketiga, akses lahan, sumber penghidupan utama petani."],
+["Budaya dan kearifan lokal","Keempat, kesesuaian dengan budaya setempat."],
+["Keselamatan dan kesehatan kerja","Kelima, keselamatan dan kesehatan pekerja."]]},
+{ic:"🗂️",t:"Cara Mengumpulkan Data",s:[
+["Observasi lapangan","Data dikumpulkan lewat observasi langsung di lokasi."],
+["Wawancara dan kuesioner","Lalu wawancara dan kuesioner kepada warga dan petani."],
+["Diskusi kelompok terarah (FGD)","Diskusi kelompok terarah menggali pendapat warga."],
+["Data sekunder: BPS dan profil desa","Data sekunder dari BPS dan profil desa melengkapinya."]]},
+{ic:"⚖️",t:"Risiko dan Mitigasi",s:[
+["Risiko: sengketa lahan, kesenjangan, penolakan","Risikonya antara lain sengketa lahan, kesenjangan manfaat, dan penolakan warga."],
+["Mitigasi: sosialisasi dan mekanisme pengaduan","Dikurangi dengan sosialisasi sejak awal dan mekanisme pengaduan."],
+["Mitigasi: kemitraan dan tenaga kerja lokal","Serta kemitraan petani dan prioritas tenaga kerja lokal."]]},
+{ic:"✅",t:"Kriteria Layak Sosial",s:[
+["Diterima masyarakat sekitar","Layak sosial bila diterima masyarakat sekitar."],
+["Menyerap tenaga kerja lokal","Menyerap tenaga kerja lokal."],
+["Tidak memicu konflik berkepanjangan","Tidak memicu konflik berkepanjangan."],
+["Manfaat terbagi secara adil","Dan manfaatnya terbagi adil."]]},
+{ic:"📝",t:"Kesimpulan",s:[
+["Aspek sosial bagian penting studi kelayakan","Aspek sosial adalah bagian penting studi kelayakan agribisnis."],
+["Menilai dampak dan penerimaan masyarakat","Ia menilai dampak usaha dan penerimaan masyarakat."],
+["Usaha layak bila bermanfaat dan berkelanjutan","Usaha layak bila bermanfaat bagi pelaku dan masyarakat, sehingga berkelanjutan."]]},
+{ic:"🙏",t:"Terima Kasih",s:[
+["Jonathan Immanuel Sihombing · 2301110731","Sekian dari saya, Jonathan Immanuel Sihombing. Terima kasih atas perhatiannya."]]}
+];
+const $=i=>document.getElementById(i),stage=$("stage"),card=$("card"),sub=$("sub");
+const flat=[];S.forEach((x,i)=>x.s.forEach((b,j)=>flat.push([i,j,b[1].length])));
+const total=flat.length,cum=[];let cc=0;flat.slice().reverse().forEach(f=>{cc+=f[2];cum.unshift(cc)});
+const idx=(i,j)=>flat.findIndex(f=>f[0]===i&&f[1]===j);
+const LIMIT=225;let si=0,st=0,run=false,tok=0,muted=false,timer,el=0,tick;
+const talk=v=>stage.classList.toggle("talking",v);
+const fm=s=>Math.floor(s/60)+":"+String(Math.floor(s%60)).padStart(2,"0");
+function render(i,all){const x=S[i];card.style.animation="none";card.offsetWidth;card.style.animation="";
+  card.innerHTML=`<div class="top"><div class="ic">${x.ic}</div><div><div class="n">Slide ${i+1} dari ${S.length}</div><h2>${x.t}</h2></div></div><ul id="ul"></ul>`;if(all)x.s.forEach(b=>add(b[0]))}
+function add(t){const l=document.createElement("li");l.textContent=t;$("ul").appendChild(l)}
+function rate(){const k=idx(si,st),left=Math.max(LIMIT-el,10);return Math.min(1.5,Math.max(1.05,(cum[k]/14)/left))}
+function say(text,cb,tk){
+  const r=rate();let done=false,w;const fin=()=>{if(done)return;done=true;clearTimeout(w);talk(false);if(tk===tok)cb()};
+  talk(true);
+  if(muted||!("speechSynthesis" in window)){w=setTimeout(fin,text.length*68/r+700);return}
+  try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang="id-ID";u.rate=r;
+    const v=speechSynthesis.getVoices().find(v=>/^id/i.test(v.lang));if(v)u.voice=v;
+    u.onend=fin;u.onerror=()=>{w=setTimeout(fin,text.length*65/r)};
+    w=setTimeout(fin,text.length*130/r+3000);speechSynthesis.speak(u)}catch(e){w=setTimeout(fin,text.length*68/r+700)}
+}
+function go(tk){
+  if(tk!==tok||!run)return;
+  if(si>=S.length){run=false;clearInterval(tick);$("pp").textContent="↻ Ulangi";return}
+  const x=S[si];if(st===0)render(si);
+  if(st>=x.s.length){si++;st=0;timer=setTimeout(()=>go(tk),450);return}
+  const b=x.s[st];add(b[0]);sub.textContent=b[1];$("fill").style.width=((idx(si,st)+1)/total*100)+"%";
+  say(b[1],()=>{st++;timer=setTimeout(()=>go(tk),300)},tk);
+}
+function play(){tok++;run=true;clearTimeout(timer);clearInterval(tick);tick=setInterval(()=>{el++;$("clock").textContent=fm(el)+" / maks 4:00"},1000);$("pp").textContent="⏸ Jeda";go(tok)}
+function stop(){tok++;run=false;clearTimeout(timer);clearInterval(tick);talk(false);try{speechSynthesis.cancel()}catch(e){}$("pp").textContent="▶ Lanjut"}
+function jump(n){const was=run;stop();si=Math.max(0,Math.min(S.length-1,n));st=0;
+  $("fill").style.width=((idx(si,S[si].s.length-1)+1)/total*100)+"%";
+  if(was)play();else{render(si,true);sub.textContent=S[si].s[S[si].s.length-1][1]}}
+const started=()=>$("start").classList.contains("hid");
+$("go").onclick=()=>{$("start").classList.add("hid");si=0;st=0;el=0;play()};
+$("pp").onclick=()=>{if(!started())return;if(run)stop();else{if(si>=S.length){si=0;st=0;el=0}play()}};
+$("prev").onclick=()=>started()&&jump(si-(st===0?1:0));
+$("next").onclick=()=>started()&&jump(si+1);
+$("mute").onclick=e=>{muted=!muted;e.target.textContent=muted?"🔇 Suara: mati":"🔊 Suara: hidup";if(muted)try{speechSynthesis.cancel()}catch(x){}};
+render(0,true);sub.textContent="Tekan Mulai Presentasi untuk memutar animasi dan narasi.";
+</script>
+</body>
+</html>
